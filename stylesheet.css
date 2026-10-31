@@ -159,6 +159,13 @@ video {
   text-align: center;
 }
 
+.equal-contribution {
+  margin-left: 0.12em;
+  color: #111;
+  font-size: 0.65em;
+  line-height: 0;
+}
+
 .publication-links {
   display: flex;
   flex-wrap: wrap;
